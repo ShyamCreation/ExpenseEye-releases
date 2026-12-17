@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExpenseEye — Offline-First Personal &amp; Household Expense Tracker</title>
+  <meta name="description" content="ExpenseEye is an offline-first personal and household expense tracker for Android with 1-tap templates, budgets, savings goals, lending ledgers, reminders, and encrypted backups." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #00897b;
+      --accent-dark: #00695c;
+      --accent-soft: #e6f4f2;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1rem;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    .nav-links a:hover {
+      color: var(--accent-dark);
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 28px;
+      margin-bottom: 28px;
+    }
+    .pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 2rem;
+      line-height: 1.25;
+    }
+    .lead {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 700px;
+    }
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: 1px solid transparent;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background: var(--accent-dark);
+    }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent-dark);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    footer {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer a {
+      color: var(--accent-dark);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav" aria-label="Primary Navigation">
+      <a class="brand" href="./">
+        <span class="brand-badge" aria-hidden="true">₹</span>
+        <span>ExpenseEye</span>
+      </a>
+      <div class="nav-links">
+        <a href="./privacy/">Privacy Policy</a>
+        <a href="./terms/">Terms of Service</a>
+        <a href="https://github.com/ShyamCreation/ExpenseEye-releases/releases" rel="noopener">Releases</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="pill">Android • Offline-First • No Account Required</span>
+      <h1>ExpenseEye</h1>
+      <p class="lead">
+        ExpenseEye is an offline-first personal and household expense tracker for Android. Log daily expenses, income, and transfers in under two seconds with 1-tap templates, manage monthly budgets and savings goals, track lending &amp; borrowing ledgers, set bill reminders, and keep encrypted local backups.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="./privacy/">Read Privacy Policy</a>
+        <a class="btn btn-secondary" href="./terms/">Terms of Service</a>
+        <a class="btn btn-secondary" href="https://github.com/ShyamCreation/ExpenseEye-releases/releases" rel="noopener">Download APK Releases</a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Key Features">
+      <article class="card">
+        <h2>Fast 1-Tap Logging</h2>
+        <p>Log expenses, income, and transfers quickly with 1-tap templates, smart defaults, home screen widgets, and optional event tagging.</p>
+      </article>
+      <article class="card">
+        <h2>Budgets, Analytics &amp; Savings</h2>
+        <p>Track monthly reset-cycle budgets, inspect spending and net-saving trends, and manage dedicated savings goals alongside Infinite Savings.</p>
+      </article>
+      <article class="card">
+        <h2>100% Local &amp; Encrypted</h2>
+        <p>All financial records, lending ledgers, reminders, and secure notes stay on your device with SQLCipher encryption, biometric lock, and password-protected ZIP backups.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <span>ExpenseEye (<code>com.expenseeye.app</code>) • Developed by Shyam (ShyamCreation)</span>
+    <span>
+      <a href="./privacy/">Privacy Policy</a> ·
+      <a href="./terms/">Terms of Service</a>
+    </span>
+  </footer>
+</body>
+</html>

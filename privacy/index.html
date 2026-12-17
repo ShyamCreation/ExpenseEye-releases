@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ExpenseEye</title>
+  <meta name="description" content="Privacy Policy for ExpenseEye (com.expenseeye.app). Learn how ExpenseEye stores data locally on your device with encryption and zero tracking." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #00897b;
+      --accent-dark: #00695c;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    .nav-links a:hover { color: var(--accent-dark); }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .doc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.9rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 24px; }
+    h2 { margin: 26px 0 8px; font-size: 1.18rem; color: var(--text); }
+    p, li { color: var(--muted); font-size: 0.97rem; }
+    ul { padding-left: 20px; margin: 8px 0 12px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent-dark); }
+    footer {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 20px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav" aria-label="Primary Navigation">
+      <a class="brand" href="../">ExpenseEye</a>
+      <div class="nav-links">
+        <a href="../">Home</a>
+        <a href="./">Privacy Policy</a>
+        <a href="../terms/">Terms of Service</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <article class="doc">
+      <h1>Privacy Policy for ExpenseEye</h1>
+      <p class="meta"><strong>App Package:</strong> <code>com.expenseeye.app</code> &nbsp;|&nbsp; <strong>Developer:</strong> Shyam (ShyamCreation) &nbsp;|&nbsp; <strong>Effective Date:</strong> December 18, 2026</p>
+
+      <p>
+        ExpenseEye is built as an offline-first personal and household expense tracker. Your privacy is central to the app's design: your financial records belong to you and remain on your device.
+      </p>
+
+      <h2>1. Data Collection and Local Storage</h2>
+      <ul>
+        <li><strong>No User Accounts or Cloud Sync:</strong> ExpenseEye does not require registration, login, or an account, and does not upload your transactions, budgets, savings goals, lending records, reminders, or secure notes to any developer server.</li>
+        <li><strong>On-Device Database &amp; Encryption:</strong> All app data is stored locally on your device. ExpenseEye uses SQLCipher database encryption by default (configurable in Security &amp; Privacy settings) and optional biometric/device authentication to protect your data on-device.</li>
+        <li><strong>User-Controlled Backups:</strong> When you export JSON/CSV files or enable automatic backups to a folder you select, the backup files are written only to the local or user-selected Storage Access Framework folder you choose, or shared through the Android share sheet at your request. Backup passwords you set are never sent to any server.</li>
+      </ul>
+
+      <h2>2. No Advertising, Tracking, or Third-Party Analytics</h2>
+      <p>
+        ExpenseEye contains <strong>no</strong> advertising SDKs, <strong>no</strong> behavioral tracking, <strong>no</strong> third-party analytics or crash-telemetry SDKs, and does not sell, rent, or share personal or financial data with third parties.
+      </p>
+
+      <h2>3. Optional Network Requests</h2>
+      <p>
+        Although ExpenseEye works offline, the app may make limited, read-only HTTPS requests only for the following purposes:
+      </p>
+      <ul>
+        <li><strong>App Update &amp; Status Checks:</strong> Checking public version metadata to notify you when a new ExpenseEye release is available.</li>
+        <li><strong>Demo Mode Sample Data:</strong> When you explicitly enable Demo Mode, fetching the public sample dataset (isolated in an in-memory database without touching your real data).</li>
+        <li><strong>Release Downloads:</strong> Opening the public GitHub Releases page (<code>ShyamCreation/ExpenseEye-releases</code>) if you choose to download an update.</li>
+      </ul>
+
+      <h2>4. Device Permissions Used</h2>
+      <ul>
+        <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used only for optional update checks and Demo Mode sample data fetching.</li>
+        <li><strong>Notifications &amp; Exact Alarms (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>USE_EXACT_ALARM</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>):</strong> Used solely to deliver your local daily expense logging prompts and bill reminders reliably on schedule, including after device restarts.</li>
+        <li><strong>Biometric Authentication (<code>USE_BIOMETRIC</code>):</strong> Used only when you enable App Lock to verify your identity locally using Android's biometric prompt.</li>
+        <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used for optional haptic feedback within the app interface.</li>
+      </ul>
+
+      <h2>5. Data Deletion &amp; Retention</h2>
+      <p>
+        Because all data is stored locally on your device, you have full control over retention and deletion. You can edit or delete individual records, reset app data from Settings, or uninstall ExpenseEye to remove app-private local data. Any backup files you manually exported to a custom folder remain under your control until you delete them.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        ExpenseEye is a general-purpose personal finance utility and does not knowingly collect personal information from children.
+      </p>
+
+      <h2>7. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy when new features or permissions are added to ExpenseEye. Any updates will be published on this page with an updated effective date.
+      </p>
+
+      <h2>8. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or ExpenseEye, you can reach the developer via the public project repository:
+        <a href="https://github.com/ShyamCreation/ExpenseEye-releases/issues" rel="noopener">github.com/ShyamCreation/ExpenseEye-releases/issues</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <span>© 2026 ExpenseEye • ShyamCreation</span>
+    <span><a href="../">Back to Home</a> · <a href="../terms/">Terms of Service</a></span>
+  </footer>
+</body>
+</html>
