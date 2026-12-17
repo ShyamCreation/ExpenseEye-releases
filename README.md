@@ -2,7 +2,7 @@
 
 Public signed APK downloads and release notes for **ExpenseEye** (offline-first personal & household expense tracker for Android).
 
-> 📥 **Latest Release:** [**v1.7.0**](https://github.com/ShyamCreation/ExpenseEye-releases/releases/tag/v1.7.0) (`Android 11+ / minSdk 30`)  
+> 📥 **Latest Release:** [**v1.7.1**](https://github.com/ShyamCreation/ExpenseEye-releases/releases/tag/v1.7.1) (`Android 11+ / minSdk 30`)  
 > 📋 **All Releases:** [View all releases & changelogs](https://github.com/ShyamCreation/ExpenseEye-releases/releases)
 
 ---
@@ -13,9 +13,21 @@ Each release provides ABI-specific signed APKs for smaller download sizes:
 
 | APK File | Best For |
 | --- | --- |
-| `expenseeye-v1.7.0-arm64-v8a-release.apk` | Most modern Android phones & tablets (recommended) |
-| `expenseeye-v1.7.0-armeabi-v7a-release.apk` | Older 32-bit ARM Android devices |
-| `expenseeye-v1.7.0-x86_64-release.apk` | x86_64 Android emulators / ChromeOS |
+| `expenseeye-v1.7.1-arm64-v8a-release.apk` | Most modern Android phones & tablets (recommended) |
+| `expenseeye-v1.7.1-armeabi-v7a-release.apk` | Older 32-bit ARM Android devices |
+| `expenseeye-v1.7.1-x86_64-release.apk` | x86_64 Android emulators / ChromeOS |
+
+---
+
+## What's New in v1.7.1
+
+- **Smooth Uninstall & Reinstall Recovery:** Prevents startup loading issues after reinstalling and helps recover your latest backups automatically or unlock them with your backup password.
+- **Instant Transaction Saving:** Saving, editing, deleting, and batch-logging transactions now complete immediately without delays.
+- **Savings Pinning & Entry Controls:** Pin up to **3** favorite Savings goals at the top, delete individual deposit or withdrawal entries with automatic balance recalculation, and confirm before deleting goals or entries.
+- **Safer Confirmations Across the App:** Added confirmation prompts before deleting **1-Tap Templates**, **Reminders**, **Local Backup Snapshots**, or resetting a **Custom Backup Folder**.
+- **Secure Notes Vault Safeguards:** Accidental swipe-downs with unsaved edits now prompt **Save** or **Discard**, and editing an existing note places your cursor at the end of the text.
+- **Region-Aware Numbers & Calculator Fix:** Automatically formats numbers live while typing and in displays based on your device region (Indian `12,34,567.89`, Western `1,234,567.89`, European `1.234.567,89`), prevents Calculator 10-digit overflow errors, and keeps large 10-digit amounts cleanly on a single line.
+- **Cleaner Hub, Savings & Feature Discovery:** Streamlined **Notifications & Alarms**, reorganized **Backups, ZIP & Recovery** into 3 clear cards, cleaned up **Update & Share**, **Savings**, and **Words Suggestion**, and added contextual in-app Feature Discovery tips.
 
 ---
 
