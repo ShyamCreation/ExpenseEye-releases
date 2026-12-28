@@ -2,7 +2,7 @@
 
 Public signed APK downloads and release notes for **ExpenseEye** (offline-first personal & household expense tracker for Android).
 
-> 📥 **Latest Release:** [**v1.7.1**](https://github.com/ShyamCreation/ExpenseEye-releases/releases/tag/v1.7.1) (`Android 11+ / minSdk 30`)  
+> 📥 **Latest Release:** [**v1.7.4**](https://github.com/ShyamCreation/ExpenseEye-releases/releases/tag/v1.7.4) (`Android 11+ / minSdk 30`)  
 > 📋 **All Releases:** [View all releases & changelogs](https://github.com/ShyamCreation/ExpenseEye-releases/releases)
 
 ---
@@ -11,11 +11,39 @@ Public signed APK downloads and release notes for **ExpenseEye** (offline-first 
 
 Each release provides ABI-specific signed APKs for smaller download sizes:
 
-| APK File | Best For |
-| --- | --- |
-| `expenseeye-v1.7.1-arm64-v8a-release.apk` | Most modern Android phones & tablets (recommended) |
-| `expenseeye-v1.7.1-armeabi-v7a-release.apk` | Older 32-bit ARM Android devices |
-| `expenseeye-v1.7.1-x86_64-release.apk` | x86_64 Android emulators / ChromeOS |
+| APK File | Size | Best For |
+| --- | --- | --- |
+| [`expenseeye-v1.7.4-arm64-v8a-release.apk`](https://github.com/ShyamCreation/ExpenseEye-releases/releases/download/v1.7.4/expenseeye-v1.7.4-arm64-v8a-release.apk) | 13.78 MB | Most modern Android phones & tablets (recommended) |
+| [`expenseeye-v1.7.4-armeabi-v7a-release.apk`](https://github.com/ShyamCreation/ExpenseEye-releases/releases/download/v1.7.4/expenseeye-v1.7.4-armeabi-v7a-release.apk) | 12.77 MB | Older 32-bit ARM Android devices |
+| [`expenseeye-v1.7.4-x86_64-release.apk`](https://github.com/ShyamCreation/ExpenseEye-releases/releases/download/v1.7.4/expenseeye-v1.7.4-x86_64-release.apk) | 13.91 MB | x86_64 Android emulators / ChromeOS |
+
+---
+
+## What's New in v1.7.4
+
+- **Floating Tab Bar & Smooth Morph:** Navigation now floats in a sleek pill bar with a smooth sliding indicator that morphs uniformly into a circle when scrolling down across all five tabs (**Home**, **History**, **Analytics**, **Savings**, **Hub**).
+- **Subtle Scroll-Time Transparency:** The floating `+` button, collapsed circular tab, and scroll-to-top (`^`) button gently fade while scrolling so underlying content stays readable, then return smoothly when you stop.
+- **Press-and-Hold Peek for Hidden Amounts:** When **Hide Amounts** is active, press and hold the `+` button on **Home**, **History**, or **Lending & Borrowing**—or the collapsed circle on other tabs—to briefly peek at real amounts; release to hide them again immediately without opening anything accidentally.
+- **Smarter Hub Settings Search:** Tapping any search result jumps straight to the exact setting, scrolls it into view, and gently highlights it until you tap or scroll—pressing Back keeps your search query and scroll position intact.
+- **Clearer Template Schedule Wording:** Removed alarm-only wording from **1-Tap Template** schedule labels for clearer auto-log setup.
+
+---
+
+## What's New in v1.7.3
+
+- **Hide Amounts Privacy Mode:** Tap the single eye icon on **Home** to mask monetary amounts with lowercase `x` digits on **Home Only** or **Everywhere**—saved automatically with zero flash on launch.
+- **Cleaner History & Card Filter:** Removed the extra clock icon from the **History** header and added a **Card Used** filter in **Transaction History Filters**.
+- **Used Apps Rename:** Renamed **Payment Apps** to **Used Apps** across Master Lists and template forms for clearer wording.
+- **1-Tap Template Auto-Log & Blank Notes:** Schedule recurring Daily, Weekly, or Monthly auto-logging on fixed-amount templates with a shared schedule picker, two-option turn-off dialog (skip next vs. stop forever), and blank notes preserved when no note is entered.
+- **"Add more" Capsule in Log Transaction:** Added an **"Add more"** chip at the end of **Category**, **Used App**, **Source Account**, **Card Used**, and **Event** selectors that jumps to Master Lists and auto-selects the newly created item on return.
+
+---
+
+## What's New in v1.7.2
+
+- **Optional Google Drive Encrypted Backups:** Connect your own Google Drive account to store password-protected AES-256 ZIP backups in an **"ExpenseEye Backups"** folder with daily morning automatic backups (retaining only the latest auto-backup) and in-app download & restore.
+- **Analytics Top Account & Card + Collapsible Categories:** Added a filter-aware **Most Used Account & Card** card, collapsed **All Categories** into a dropdown card, and added clear period labels across applicable Analytics cards.
+- **Update Dialog & Post-Update "What's New" Sheet:** Displays the latest version and up to 3 changelog highlights with a red `i` indicator in **Hub > About & App Info** until updated, plus a one-time post-update **What's New** sheet on launch.
 
 ---
 
